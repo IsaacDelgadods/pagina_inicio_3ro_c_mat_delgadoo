@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OREO | Gira, lame y mójala</title>
+  <meta name="description" content="Sitio oficial de la marca OREO: productos, historia y contacto. Descubre la galleta más querida del mundo." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="contenedor">
+      <div class="logo">OR<span>E</span>O</div>
+      <button class="burger" aria-label="Abrir menú">☰</button>
+      <ul class="menu">
+        <li><a class="activo" href="index.html">Inicio</a></li>
+        <li><a href="pages/productos.html">Productos</a></li>
+        <li><a href="pages/historia.html">Historia</a></li>
+        <li><a href="pages/contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="fondo" src="assets-img/hero.jpg" alt="Galletas OREO cayendo en leche" />
+      <div class="texto">
+        <h1>GIRA, LAME Y MÓJALA</h1>
+        <p>Más de 100 años haciendo del momento más simple del día algo delicioso.</p>
+        <a class="btn" href="pages/productos.html">Ver productos</a>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor reveal">
+        <div class="galleta">OREO</div>
+        <h2 class="titulo">Haz clic en la galleta</h2>
+        <p class="subtitulo">Mójala en leche, es la mejor parte.</p>
+      </div>
+    </section>
+
+    <section class="seccion azul">
+      <div class="contenedor reveal">
+        <h2 class="titulo">Nuestros favoritos</h2>
+        <p class="subtitulo">Tres formas de disfrutar el clásico</p>
+        <div class="grid">
+          <article class="card">
+            <img src="assets-img/producto-1.jpg" alt="OREO Original" loading="lazy" />
+            <div class="cuerpo"><h3>OREO Original</h3><p>La receta de siempre: dos galletas de cacao y crema de vainilla.</p></div>
+          </article>
+          <article class="card">
+            <img src="assets-img/producto-2.jpg" alt="OREO Golden" loading="lazy" />
+            <div class="cuerpo"><h3>OREO Golden</h3><p>Galleta dorada de vainilla con el mismo relleno irresistible.</p></div>
+          </article>
+          <article class="card">
+            <img src="assets-img/producto-3.jpg" alt="OREO Shake" loading="lazy" />
+            <div class="cuerpo"><h3>OREO Shake</h3><p>Malteada cremosa con trozos de galleta en cada sorbo.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="contenedor reveal">
+        <h2 class="titulo">OREO en números</h2>
+        <p class="subtitulo">Un ícono global</p>
+        <div class="cifras">
+          <div class="cifra"><strong data-contador="1912">0</strong><span>Año de origen</span></div>
+          <div class="cifra"><strong data-contador="100">0</strong><span>Países</span></div>
+          <div class="cifra"><strong data-contador="40">0</strong><span>Mil millones al año</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">© 2026 OREO — Proyecto de demostración. Todos los derechos de marca a sus dueños.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

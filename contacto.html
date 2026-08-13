@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto OREO | Escríbenos</title>
+  <meta name="description" content="Contacta al equipo de OREO: dudas, sugerencias y nuevas ideas de sabores." />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <header class="nav">
+    <div class="contenedor">
+      <div class="logo">OR<span>E</span>O</div>
+      <button class="burger" aria-label="Abrir menú">☰</button>
+      <ul class="menu">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="historia.html">Historia</a></li>
+        <li><a class="activo" href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion azul">
+      <div class="contenedor reveal">
+        <h1 class="titulo">Contacto</h1>
+        <p class="subtitulo">¿Tienes una idea de sabor? Queremos escucharla.</p>
+        <form class="form">
+          <input type="text" placeholder="Tu nombre" required />
+          <input type="email" placeholder="Tu correo" required />
+          <select required>
+            <option value="">Motivo del mensaje</option>
+            <option>Sugerencia de sabor</option>
+            <option>Atención al cliente</option>
+            <option>Prensa</option>
+          </select>
+          <textarea placeholder="Tu mensaje" required></textarea>
+          <button class="btn" type="submit">Enviar mensaje</button>
+          <p class="aviso"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">© 2026 OREO — Proyecto de demostración.</div>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

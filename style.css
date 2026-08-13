@@ -1,0 +1,175 @@
+/* ============================================
+   OREO — Hoja de estilos principal
+   ============================================ */
+
+:root {
+  --azul: #0033a0;
+  --azul-osc: #001a5c;
+  --negro: #0d0d0d;
+  --crema: #f7f3e9;
+  --blanco: #ffffff;
+  --radio: 18px;
+  --sombra: 0 18px 40px rgba(0, 0, 0, 0.35);
+  --fuente: "Trebuchet MS", "Segoe UI", Arial, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--fuente);
+  background: var(--negro);
+  color: var(--blanco);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+
+.contenedor { width: min(1150px, 92%); margin: 0 auto; }
+
+/* ---------- NAVEGACIÓN ---------- */
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(0, 26, 92, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.12);
+}
+.nav .contenedor {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 0;
+}
+.logo {
+  font-size: 1.7rem; font-weight: 900; letter-spacing: 4px;
+  font-style: italic;
+}
+.logo span { color: #ffd400; }
+.menu { display: flex; gap: 28px; list-style: none; }
+.menu a {
+  font-weight: 700; text-transform: uppercase; font-size: .85rem;
+  letter-spacing: 1px; padding-bottom: 4px; border-bottom: 2px solid transparent;
+  transition: .25s;
+}
+.menu a:hover, .menu a.activo { border-color: #ffd400; color: #ffd400; }
+.burger {
+  display: none; background: none; border: 0; color: #fff;
+  font-size: 1.6rem; cursor: pointer;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  position: relative; min-height: 78vh;
+  display: grid; place-items: center; text-align: center;
+  background: radial-gradient(circle at 50% 40%, var(--azul), var(--negro) 75%);
+  overflow: hidden;
+}
+.hero img.fondo {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  object-fit: cover; opacity: .5;
+}
+.hero .texto { position: relative; padding: 90px 20px; }
+.hero h1 {
+  font-size: clamp(2.6rem, 8vw, 5.5rem); font-weight: 900;
+  font-style: italic; letter-spacing: 3px; text-shadow: 0 8px 24px #000;
+}
+.hero p { font-size: 1.15rem; max-width: 560px; margin: 16px auto 28px; }
+
+/* ---------- BOTÓN ---------- */
+.btn {
+  display: inline-block; padding: 14px 34px; border-radius: 999px;
+  background: #ffd400; color: var(--negro); font-weight: 800;
+  text-transform: uppercase; letter-spacing: 1px; border: 0; cursor: pointer;
+  transition: transform .2s, box-shadow .2s;
+}
+.btn:hover { transform: translateY(-3px) scale(1.04); box-shadow: 0 12px 26px rgba(255, 212, 0, .35); }
+.btn.alt { background: var(--blanco); }
+
+/* ---------- SECCIONES ---------- */
+.seccion { padding: 80px 0; }
+.seccion.azul { background: linear-gradient(160deg, var(--azul-osc), var(--azul)); }
+.titulo {
+  font-size: clamp(1.9rem, 4vw, 3rem); font-weight: 900; font-style: italic;
+  text-align: center; margin-bottom: 12px;
+}
+.subtitulo { text-align: center; color: #c9d4f0; margin-bottom: 46px; }
+
+/* ---------- TARJETAS ---------- */
+.grid {
+  display: grid; gap: 26px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+.card {
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: var(--radio); overflow: hidden;
+  box-shadow: var(--sombra); transition: transform .3s, border-color .3s;
+}
+.card:hover { transform: translateY(-8px); border-color: #ffd400; }
+.card img { height: 220px; width: 100%; object-fit: cover; }
+.card .cuerpo { padding: 20px; }
+.card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+.card p { color: #d9e0f2; font-size: .95rem; }
+
+/* ---------- GALLETA ANIMADA ---------- */
+.galleta {
+  width: 190px; height: 190px; margin: 0 auto 30px;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, #201812 0 6px, #2c211a 6px 12px);
+  border: 10px solid #17110d;
+  display: grid; place-items: center;
+  color: var(--crema); font-weight: 900; font-style: italic; letter-spacing: 3px;
+  box-shadow: inset 0 0 30px #000, var(--sombra);
+  animation: girar 14s linear infinite;
+  cursor: pointer;
+}
+@keyframes girar { to { transform: rotate(360deg); } }
+.galleta.mojada { animation: mojar .9s ease; }
+@keyframes mojar {
+  50% { transform: translateY(60px) scale(.92); filter: brightness(.7); }
+}
+
+/* ---------- CONTADOR ---------- */
+.cifras { display: flex; flex-wrap: wrap; justify-content: center; gap: 60px; }
+.cifra strong { display: block; font-size: 2.8rem; color: #ffd400; font-weight: 900; }
+.cifra span { font-size: .85rem; text-transform: uppercase; letter-spacing: 2px; }
+
+/* ---------- LÍNEA DE TIEMPO ---------- */
+.timeline { border-left: 3px solid #ffd400; padding-left: 26px; max-width: 720px; margin: 0 auto; }
+.timeline li { list-style: none; margin-bottom: 30px; position: relative; }
+.timeline li::before {
+  content: ""; position: absolute; left: -35px; top: 8px;
+  width: 14px; height: 14px; border-radius: 50%; background: #ffd400;
+}
+.timeline h3 { color: #ffd400; }
+
+/* ---------- FORMULARIO ---------- */
+.form { max-width: 560px; margin: 0 auto; display: grid; gap: 16px; }
+.form input, .form textarea, .form select {
+  padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(255,255,255,.2);
+  background: rgba(255,255,255,.08); color: #fff; font-family: var(--fuente); font-size: 1rem;
+}
+.form textarea { min-height: 130px; resize: vertical; }
+.form input::placeholder, .form textarea::placeholder { color: #b9c3de; }
+.aviso { text-align: center; font-weight: 700; color: #ffd400; min-height: 24px; }
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background: #000; padding: 40px 0; text-align: center;
+  border-top: 2px solid rgba(255,255,255,.1); color: #9aa4bd; font-size: .9rem;
+}
+
+/* ---------- ANIMACIÓN AL SCROLL ---------- */
+.reveal { opacity: 0; transform: translateY(35px); transition: .7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 780px) {
+  .burger { display: block; }
+  .menu {
+    position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; gap: 0; background: var(--azul-osc);
+    max-height: 0; overflow: hidden; transition: max-height .35s;
+  }
+  .menu.abierto { max-height: 300px; }
+  .menu li { padding: 14px 22px; border-top: 1px solid rgba(255,255,255,.08); }
+}
